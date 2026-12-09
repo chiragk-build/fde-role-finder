@@ -19,13 +19,13 @@ Your resume goes to that chat service, as anything you share there does. The pro
 
 Every role is one you could apply for today, in your city, where the work is building or deploying AI with customers. Each one says why you fit, what is missing, and the free course that closes it.
 
-<table><tr>
-<td width="50%"><img src="assets/result-strong-fit.png" alt="A Strong fit role from a real report: the fit, the must-haves marked yes, partial or no, the place, the gap and the course"></td>
-<td width="50%"><img src="assets/result-stretch.png" alt="A Stretch role from a real report: the score, what is missing, the course, and how to say it in your application"></td>
-</tr><tr>
-<td><sub><b>Strong fit.</b> You pass a strict recruiter's screen. Your one gap, and the course for it.</sub></td>
-<td><sub><b>Stretch: apply anyway.</b> You meet most of it. What is missing is named, with how to say it honestly.</sub></td>
-</tr></table>
+**Strong fit.** You pass a strict recruiter's screen. Your one gap, and the course for it.
+
+<p><img src="assets/result-strong-fit.png" alt="A Strong fit role from a real report: the fit, the must-haves marked yes, partial or no, the place, the gap and the course" width="640"></p>
+
+**Stretch: apply anyway.** You meet most of it. What is missing is named, with the course and how to say it honestly.
+
+<p><img src="assets/result-stretch.png" alt="A Stretch role from a real report: the score, what is missing, the course, and how to say it in your application" width="640"></p>
 
 And **Within reach next**: the roles you are close to, what stops you, and which course opens them. Most people apply when they meet 60 to 70 percent of a job's list, and employers ask them to. Anthropic writes on its job posts: "We encourage you to apply even if you do not believe you meet every single qualification." So the report does not hide those roles. It labels them.
 
