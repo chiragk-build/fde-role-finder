@@ -1,0 +1,8 @@
+interface:
+  display_name: "FDE Role Finder"
+  short_description: "Finds open AI roles that fit your resume, under any title, with live links and the one gap to close"
+  icon_large: "./assets/logo.png"
+  brand_color: "#E8743B"
+  default_prompt: "Find forward deployed engineer roles that fit my resume"
+policy:
+  allow_implicit_invocation: true

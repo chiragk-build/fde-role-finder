@@ -1,0 +1,1257 @@
+{
+ "checked": "2026-12-07",
+ "note": "Employers' own public job sites, read the way their public search pages read them; no login. ats: greenhouse|lever|ashby (slug), workday (host, site), oracle (host, site, location_id), eightfold (base, domain), zwayam, site (a named reader in scripts/employer_sites.py). 'country' marks a site searched only for people looking in that country. Add your own: {\"name\":...,\"ats\":\"greenhouse\",\"slug\":...} or {\"name\":...,\"ats\":\"workday\",\"host\":\"<x>.wd3.myworkdayjobs.com\",\"site\":...}.",
+ "companies": [
+  {
+   "name": "Anthropic",
+   "ats": "greenhouse",
+   "slug": "anthropic"
+  },
+  {
+   "name": "OpenAI",
+   "ats": "ashby",
+   "slug": "openai"
+  },
+  {
+   "name": "Cohere",
+   "ats": "ashby",
+   "slug": "cohere"
+  },
+  {
+   "name": "Palantir",
+   "ats": "lever",
+   "slug": "palantir"
+  },
+  {
+   "name": "Databricks",
+   "ats": "greenhouse",
+   "slug": "databricks"
+  },
+  {
+   "name": "Scale AI",
+   "ats": "greenhouse",
+   "slug": "scaleai"
+  },
+  {
+   "name": "Glean",
+   "ats": "greenhouse",
+   "slug": "gleanwork"
+  },
+  {
+   "name": "Sierra",
+   "ats": "ashby",
+   "slug": "sierra"
+  },
+  {
+   "name": "Decagon",
+   "ats": "ashby",
+   "slug": "decagon"
+  },
+  {
+   "name": "Harvey",
+   "ats": "ashby",
+   "slug": "harvey"
+  },
+  {
+   "name": "Writer",
+   "ats": "ashby",
+   "slug": "writer"
+  },
+  {
+   "name": "ElevenLabs",
+   "ats": "ashby",
+   "slug": "elevenlabs"
+  },
+  {
+   "name": "Perplexity",
+   "ats": "ashby",
+   "slug": "perplexity"
+  },
+  {
+   "name": "Replit",
+   "ats": "ashby",
+   "slug": "replit"
+  },
+  {
+   "name": "Notion",
+   "ats": "ashby",
+   "slug": "notion"
+  },
+  {
+   "name": "Ramp",
+   "ats": "ashby",
+   "slug": "ramp"
+  },
+  {
+   "name": "Vanta",
+   "ats": "ashby",
+   "slug": "vanta"
+  },
+  {
+   "name": "Snowflake",
+   "ats": "ashby",
+   "slug": "snowflake"
+  },
+  {
+   "name": "MongoDB",
+   "ats": "greenhouse",
+   "slug": "mongodb"
+  },
+  {
+   "name": "Elastic",
+   "ats": "greenhouse",
+   "slug": "elastic"
+  },
+  {
+   "name": "Datadog",
+   "ats": "greenhouse",
+   "slug": "datadog"
+  },
+  {
+   "name": "Cloudflare",
+   "ats": "greenhouse",
+   "slug": "cloudflare"
+  },
+  {
+   "name": "Okta",
+   "ats": "greenhouse",
+   "slug": "okta"
+  },
+  {
+   "name": "Zscaler",
+   "ats": "greenhouse",
+   "slug": "zscaler"
+  },
+  {
+   "name": "Twilio",
+   "ats": "greenhouse",
+   "slug": "twilio"
+  },
+  {
+   "name": "GitLab",
+   "ats": "greenhouse",
+   "slug": "gitlab"
+  },
+  {
+   "name": "Samsara",
+   "ats": "greenhouse",
+   "slug": "samsara"
+  },
+  {
+   "name": "Stripe",
+   "ats": "greenhouse",
+   "slug": "stripe"
+  },
+  {
+   "name": "Rubrik",
+   "ats": "greenhouse",
+   "slug": "rubrik"
+  },
+  {
+   "name": "Wiz",
+   "ats": "greenhouse",
+   "slug": "wizinc"
+  },
+  {
+   "name": "UiPath",
+   "ats": "ashby",
+   "slug": "uipath"
+  },
+  {
+   "name": "Celonis",
+   "ats": "greenhouse",
+   "slug": "celonis"
+  },
+  {
+   "name": "C3 AI",
+   "ats": "greenhouse",
+   "slug": "c3iot"
+  },
+  {
+   "name": "Dataiku",
+   "ats": "greenhouse",
+   "slug": "dataiku"
+  },
+  {
+   "name": "Observe.AI",
+   "ats": "greenhouse",
+   "slug": "observeai"
+  },
+  {
+   "name": "Veeva",
+   "ats": "lever",
+   "slug": "veeva"
+  },
+  {
+   "name": "Abridge",
+   "ats": "ashby",
+   "slug": "abridge"
+  },
+  {
+   "name": "Komodo Health",
+   "ats": "greenhouse",
+   "slug": "komodohealth"
+  },
+  {
+   "name": "Distyl",
+   "ats": "ashby",
+   "slug": "distyl"
+  },
+  {
+   "name": "Tennr",
+   "ats": "ashby",
+   "slug": "tennr"
+  },
+  {
+   "name": "Ambience Healthcare",
+   "ats": "ashby",
+   "slug": "ambiencehealthcare"
+  },
+  {
+   "name": "Legora",
+   "ats": "ashby",
+   "slug": "legora"
+  },
+  {
+   "name": "Rogo",
+   "ats": "ashby",
+   "slug": "rogo"
+  },
+  {
+   "name": "Basis",
+   "ats": "lever",
+   "slug": "basis"
+  },
+  {
+   "name": "Cresta",
+   "ats": "greenhouse",
+   "slug": "cresta"
+  },
+  {
+   "name": "Typeface",
+   "ats": "greenhouse",
+   "slug": "typeface"
+  },
+  {
+   "name": "Together AI",
+   "ats": "greenhouse",
+   "slug": "togetherai"
+  },
+  {
+   "name": "Baseten",
+   "ats": "ashby",
+   "slug": "baseten"
+  },
+  {
+   "name": "Modal",
+   "ats": "ashby",
+   "slug": "modal"
+  },
+  {
+   "name": "Pinecone",
+   "ats": "ashby",
+   "slug": "pinecone"
+  },
+  {
+   "name": "LangChain",
+   "ats": "ashby",
+   "slug": "langchain"
+  },
+  {
+   "name": "Arize AI",
+   "ats": "greenhouse",
+   "slug": "arizeai"
+  },
+  {
+   "name": "Fivetran",
+   "ats": "greenhouse",
+   "slug": "fivetran"
+  },
+  {
+   "name": "Starburst",
+   "ats": "greenhouse",
+   "slug": "starburst"
+  },
+  {
+   "name": "ClickHouse",
+   "ats": "ashby",
+   "slug": "clickhouse"
+  },
+  {
+   "name": "Neo4j",
+   "ats": "greenhouse",
+   "slug": "neo4j"
+  },
+  {
+   "name": "Redis",
+   "ats": "ashby",
+   "slug": "redis"
+  },
+  {
+   "name": "Temporal",
+   "ats": "ashby",
+   "slug": "temporal"
+  },
+  {
+   "name": "Grafana Labs",
+   "ats": "greenhouse",
+   "slug": "grafanalabs"
+  },
+  {
+   "name": "PagerDuty",
+   "ats": "greenhouse",
+   "slug": "pagerduty"
+  },
+  {
+   "name": "Smartsheet",
+   "ats": "greenhouse",
+   "slug": "smartsheet"
+  },
+  {
+   "name": "Asana",
+   "ats": "greenhouse",
+   "slug": "asana"
+  },
+  {
+   "name": "Dropbox",
+   "ats": "greenhouse",
+   "slug": "dropbox"
+  },
+  {
+   "name": "Workato",
+   "ats": "greenhouse",
+   "slug": "workato"
+  },
+  {
+   "name": "Airtable",
+   "ats": "greenhouse",
+   "slug": "airtable"
+  },
+  {
+   "name": "Brex",
+   "ats": "greenhouse",
+   "slug": "brex"
+  },
+  {
+   "name": "Mercury",
+   "ats": "greenhouse",
+   "slug": "mercury"
+  },
+  {
+   "name": "Plaid",
+   "ats": "ashby",
+   "slug": "plaid"
+  },
+  {
+   "name": "Chime",
+   "ats": "greenhouse",
+   "slug": "chime"
+  },
+  {
+   "name": "Affirm",
+   "ats": "greenhouse",
+   "slug": "affirm"
+  },
+  {
+   "name": "Nubank",
+   "ats": "ashby",
+   "slug": "nubank"
+  },
+  {
+   "name": "Meesho",
+   "ats": "lever",
+   "slug": "meesho"
+  },
+  {
+   "name": "Sarvam AI",
+   "ats": "ashby",
+   "slug": "sarvam"
+  },
+  {
+   "name": "Lightspeed",
+   "ats": "ashby",
+   "slug": "lightspeed"
+  },
+  {
+   "name": "Mindtickle",
+   "ats": "lever",
+   "slug": "mindtickle"
+  },
+  {
+   "name": "Saucelabs",
+   "ats": "greenhouse",
+   "slug": "saucelabs"
+  },
+  {
+   "name": "Cognition",
+   "ats": "ashby",
+   "slug": "cognition"
+  },
+  {
+   "name": "Factory",
+   "ats": "ashby",
+   "slug": "factory"
+  },
+  {
+   "name": "Magic",
+   "ats": "ashby",
+   "slug": "magic"
+  },
+  {
+   "name": "Synthesia",
+   "ats": "ashby",
+   "slug": "synthesia"
+  },
+  {
+   "name": "Heygen",
+   "ats": "greenhouse",
+   "slug": "heygen"
+  },
+  {
+   "name": "Intercom",
+   "ats": "greenhouse",
+   "slug": "intercom"
+  },
+  {
+   "name": "Outreach",
+   "ats": "lever",
+   "slug": "outreach"
+  },
+  {
+   "name": "6sense",
+   "ats": "greenhouse",
+   "slug": "6sense"
+  },
+  {
+   "name": "Demandbase",
+   "ats": "ashby",
+   "slug": "demandbase"
+  },
+  {
+   "name": "Gainsight",
+   "ats": "ashby",
+   "slug": "gainsight"
+  },
+  {
+   "name": "Coupa",
+   "ats": "lever",
+   "slug": "coupa"
+  },
+  {
+   "name": "Anaplan",
+   "ats": "greenhouse",
+   "slug": "anaplan"
+  },
+  {
+   "name": "HighRadius",
+   "ats": "greenhouse",
+   "slug": "highradius"
+  },
+  {
+   "name": "Bill.com",
+   "ats": "greenhouse",
+   "slug": "billcom"
+  },
+  {
+   "name": "Onestream",
+   "ats": "greenhouse",
+   "slug": "onestream"
+  },
+  {
+   "name": "Pigment",
+   "ats": "lever",
+   "slug": "pigment"
+  },
+  {
+   "name": "Mosaic",
+   "ats": "ashby",
+   "slug": "mosaic"
+  },
+  {
+   "name": "Cube",
+   "ats": "ashby",
+   "slug": "cube"
+  },
+  {
+   "name": "Netskope",
+   "ats": "greenhouse",
+   "slug": "netskope"
+  },
+  {
+   "name": "Illumio",
+   "ats": "ashby",
+   "slug": "illumio"
+  },
+  {
+   "name": "Snyk",
+   "ats": "ashby",
+   "slug": "snyk"
+  },
+  {
+   "name": "Orca Security",
+   "ats": "greenhouse",
+   "slug": "orcasecurity"
+  },
+  {
+   "name": "BigID",
+   "ats": "greenhouse",
+   "slug": "bigid"
+  },
+  {
+   "name": "Ping Identity",
+   "ats": "greenhouse",
+   "slug": "pingidentity"
+  },
+  {
+   "name": "Saviynt",
+   "ats": "lever",
+   "slug": "saviynt"
+  },
+  {
+   "name": "1Password",
+   "ats": "ashby",
+   "slug": "1password"
+  },
+  {
+   "name": "Jumpcloud",
+   "ats": "lever",
+   "slug": "jumpcloud"
+  },
+  {
+   "name": "Descope",
+   "ats": "greenhouse",
+   "slug": "descope"
+  },
+  {
+   "name": "Persona",
+   "ats": "ashby",
+   "slug": "persona"
+  },
+  {
+   "name": "Socure",
+   "ats": "ashby",
+   "slug": "socure"
+  },
+  {
+   "name": "Axonius",
+   "ats": "greenhouse",
+   "slug": "axonius"
+  },
+  {
+   "name": "Tanium",
+   "ats": "greenhouse",
+   "slug": "tanium"
+  },
+  {
+   "name": "Huntress",
+   "ats": "greenhouse",
+   "slug": "huntress"
+  },
+  {
+   "name": "Chainguard",
+   "ats": "greenhouse",
+   "slug": "chainguard"
+  },
+  {
+   "name": "Semgrep",
+   "ats": "ashby",
+   "slug": "semgrep"
+  },
+  {
+   "name": "HiddenLayer",
+   "ats": "greenhouse",
+   "slug": "hiddenlayer"
+  },
+  {
+   "name": "Credal",
+   "ats": "ashby",
+   "slug": "credal"
+  },
+  {
+   "name": "Tines",
+   "ats": "greenhouse",
+   "slug": "tines"
+  },
+  {
+   "name": "Torq",
+   "ats": "greenhouse",
+   "slug": "torq"
+  },
+  {
+   "name": "Eudia",
+   "ats": "greenhouse",
+   "slug": "eudia"
+  },
+  {
+   "name": "Flatiron Health",
+   "ats": "greenhouse",
+   "slug": "flatironhealth"
+  },
+  {
+   "name": "Notable",
+   "ats": "ashby",
+   "slug": "notable"
+  },
+  {
+   "name": "Suki",
+   "ats": "greenhouse",
+   "slug": "suki"
+  },
+  {
+   "name": "Commure",
+   "ats": "ashby",
+   "slug": "commure"
+  },
+  {
+   "name": "Cohere Health",
+   "ats": "greenhouse",
+   "slug": "coherehealth"
+  },
+  {
+   "name": "Infinitus",
+   "ats": "ashby",
+   "slug": "infinitus"
+  },
+  {
+   "name": "Zocdoc",
+   "ats": "greenhouse",
+   "slug": "zocdoc"
+  },
+  {
+   "name": "Doximity",
+   "ats": "greenhouse",
+   "slug": "doximity"
+  },
+  {
+   "name": "Inovalon",
+   "ats": "ashby",
+   "slug": "inovalon"
+  },
+  {
+   "name": "Lyra Health",
+   "ats": "lever",
+   "slug": "lyrahealth"
+  },
+  {
+   "name": "Anduril",
+   "ats": "greenhouse",
+   "slug": "andurilindustries"
+  },
+  {
+   "name": "Turing",
+   "ats": "greenhouse",
+   "slug": "turing"
+  },
+  {
+   "name": "Mercor",
+   "ats": "ashby",
+   "slug": "mercor"
+  },
+  {
+   "name": "Handshake",
+   "ats": "ashby",
+   "slug": "handshake"
+  },
+  {
+   "name": "Labelbox",
+   "ats": "greenhouse",
+   "slug": "labelbox"
+  },
+  {
+   "name": "Snorkel AI",
+   "ats": "greenhouse",
+   "slug": "snorkelai"
+  },
+  {
+   "name": "Cerebras",
+   "ats": "ashby",
+   "slug": "cerebras"
+  },
+  {
+   "name": "Druva",
+   "ats": "greenhouse",
+   "slug": "druva"
+  },
+  {
+   "name": "Sigmoid",
+   "ats": "greenhouse",
+   "slug": "sigmoid"
+  },
+  {
+   "name": "Zeta",
+   "ats": "lever",
+   "slug": "zeta"
+  },
+  {
+   "name": "Zeta Global",
+   "ats": "greenhouse",
+   "slug": "zetaglobal"
+  },
+  {
+   "name": "Atlan",
+   "ats": "ashby",
+   "slug": "atlan"
+  },
+  {
+   "name": "Thoughtworks",
+   "ats": "ashby",
+   "slug": "thoughtworks"
+  },
+  {
+   "name": "Faire",
+   "ats": "greenhouse",
+   "slug": "faire"
+  },
+  {
+   "name": "Klue",
+   "ats": "ashby",
+   "slug": "klue"
+  },
+  {
+   "name": "Jobber",
+   "ats": "ashby",
+   "slug": "jobber"
+  },
+  {
+   "name": "Docebo",
+   "ats": "ashby",
+   "slug": "docebo"
+  },
+  {
+   "name": "Lightspeed",
+   "ats": "ashby",
+   "slug": "lightspeedhq"
+  },
+  {
+   "name": "D2L",
+   "ats": "greenhouse",
+   "slug": "d2l"
+  },
+  {
+   "name": "PointClickCare",
+   "ats": "lever",
+   "slug": "pointclickcare"
+  },
+  {
+   "name": "AlayaCare",
+   "ats": "greenhouse",
+   "slug": "alayacare"
+  },
+  {
+   "name": "Trulioo",
+   "ats": "ashby",
+   "slug": "trulioo"
+  },
+  {
+   "name": "Ritual",
+   "ats": "greenhouse",
+   "slug": "ritual"
+  },
+  {
+   "name": "Abacus Insights",
+   "ats": "greenhouse",
+   "slug": "abacusinsights"
+  },
+  {
+   "name": "CertifyOS",
+   "ats": "ashby",
+   "slug": "certifyos"
+  },
+  {
+   "name": "Luma Health",
+   "ats": "greenhouse",
+   "slug": "lumahealth"
+  },
+  {
+   "name": "Qventus",
+   "ats": "greenhouse",
+   "slug": "qventus"
+  },
+  {
+   "name": "Appian",
+   "ats": "greenhouse",
+   "slug": "appian"
+  },
+  {
+   "name": "Toast",
+   "ats": "greenhouse",
+   "slug": "toast"
+  },
+  {
+   "name": "Zuora",
+   "ats": "greenhouse",
+   "slug": "zuora"
+  },
+  {
+   "name": "Accenture",
+   "ats": "workday",
+   "host": "accenture.wd103.myworkdayjobs.com",
+   "site": "AccentureCareers"
+  },
+  {
+   "name": "PwC",
+   "ats": "workday",
+   "host": "pwc.wd3.myworkdayjobs.com",
+   "site": "Global_Experienced_Careers"
+  },
+  {
+   "name": "Salesforce",
+   "ats": "workday",
+   "host": "salesforce.wd12.myworkdayjobs.com",
+   "site": "External_Career_Site"
+  },
+  {
+   "name": "Adobe",
+   "ats": "workday",
+   "host": "adobe.wd5.myworkdayjobs.com",
+   "site": "external_experienced"
+  },
+  {
+   "name": "Mastercard",
+   "ats": "workday",
+   "host": "mastercard.wd1.myworkdayjobs.com",
+   "site": "CorporateCareers"
+  },
+  {
+   "name": "CVS Health",
+   "ats": "workday",
+   "host": "cvshealth.wd1.myworkdayjobs.com",
+   "site": "CVS_Health_Careers"
+  },
+  {
+   "name": "Wells Fargo",
+   "ats": "workday",
+   "host": "wf.wd1.myworkdayjobs.com",
+   "site": "WellsFargoJobs"
+  },
+  {
+   "name": "Bank of America",
+   "ats": "workday",
+   "host": "ghr.wd1.myworkdayjobs.com",
+   "site": "Lateral-US"
+  },
+  {
+   "name": "Intel",
+   "ats": "workday",
+   "host": "intel.wd1.myworkdayjobs.com",
+   "site": "External"
+  },
+  {
+   "name": "Workday",
+   "ats": "workday",
+   "host": "workday.wd5.myworkdayjobs.com",
+   "site": "Workday"
+  },
+  {
+   "name": "Capital One",
+   "ats": "workday",
+   "host": "capitalone.wd12.myworkdayjobs.com",
+   "site": "Capital_One"
+  },
+  {
+   "name": "TD Bank",
+   "ats": "workday",
+   "host": "td.wd3.myworkdayjobs.com",
+   "site": "TD_Bank_Careers"
+  },
+  {
+   "name": "Manulife",
+   "ats": "workday",
+   "host": "manulife.wd3.myworkdayjobs.com",
+   "site": "MFCJH_Jobs"
+  },
+  {
+   "name": "RBC",
+   "ats": "workday",
+   "host": "rbc.wd3.myworkdayjobs.com",
+   "site": "RBCGLOBAL1"
+  },
+  {
+   "name": "Fidelity",
+   "ats": "workday",
+   "host": "fmr.wd1.myworkdayjobs.com",
+   "site": "FidelityCareers"
+  },
+  {
+   "name": "HPE",
+   "ats": "workday",
+   "host": "hpe.wd5.myworkdayjobs.com",
+   "site": "Jobsathpe"
+  },
+  {
+   "name": "Cisco",
+   "ats": "workday",
+   "host": "cisco.wd5.myworkdayjobs.com",
+   "site": "Cisco_Careers"
+  },
+  {
+   "name": "GE HealthCare",
+   "ats": "workday",
+   "host": "gehc.wd5.myworkdayjobs.com",
+   "site": "GEHC_ExternalSite"
+  },
+  {
+   "name": "Ciena",
+   "ats": "workday",
+   "host": "ciena.wd5.myworkdayjobs.com",
+   "site": "Careers"
+  },
+  {
+   "name": "Equinix",
+   "ats": "workday",
+   "host": "equinix.wd1.myworkdayjobs.com",
+   "site": "External"
+  },
+  {
+   "name": "Motorola Solutions",
+   "ats": "workday",
+   "host": "motorolasolutions.wd5.myworkdayjobs.com",
+   "site": "Careers"
+  },
+  {
+   "name": "Thomson Reuters",
+   "ats": "workday",
+   "host": "thomsonreuters.wd5.myworkdayjobs.com",
+   "site": "External_Career_Site"
+  },
+  {
+   "name": "Bristol Myers Squibb",
+   "ats": "workday",
+   "host": "bristolmyerssquibb.wd5.myworkdayjobs.com",
+   "site": "BMS"
+  },
+  {
+   "name": "Pfizer",
+   "ats": "workday",
+   "host": "pfizer.wd1.myworkdayjobs.com",
+   "site": "PfizerCareers"
+  },
+  {
+   "name": "DXC Technology",
+   "ats": "workday",
+   "host": "dxctechnology.wd1.myworkdayjobs.com",
+   "site": "DXCJobs"
+  },
+  {
+   "name": "AT&T",
+   "ats": "workday",
+   "host": "att.wd1.myworkdayjobs.com",
+   "site": "ATTGeneral"
+  },
+  {
+   "name": "Sabre",
+   "ats": "workday",
+   "host": "sabre.wd1.myworkdayjobs.com",
+   "site": "SabreJobs"
+  },
+  {
+   "name": "Elevance Health",
+   "ats": "workday",
+   "host": "elevancehealth.wd1.myworkdayjobs.com",
+   "site": "ANT"
+  },
+  {
+   "name": "NVIDIA",
+   "ats": "workday",
+   "host": "nvidia.wd5.myworkdayjobs.com",
+   "site": "NVIDIAExternalCareerSite"
+  },
+  {
+   "name": "Walmart",
+   "ats": "workday",
+   "host": "walmart.wd5.myworkdayjobs.com",
+   "site": "WalmartExternal"
+  },
+  {
+   "name": "CrowdStrike",
+   "ats": "workday",
+   "host": "crowdstrike.wd5.myworkdayjobs.com",
+   "site": "crowdstrikecareers"
+  },
+  {
+   "name": "McKesson",
+   "ats": "workday",
+   "host": "mckesson.wd3.myworkdayjobs.com",
+   "site": "External_Careers"
+  },
+  {
+   "name": "EY",
+   "ats": "workday",
+   "host": "eyglobal.wd3.myworkdayjobs.com",
+   "site": "EY"
+  },
+  {
+   "name": "Philips",
+   "ats": "workday",
+   "host": "philips.wd3.myworkdayjobs.com",
+   "site": "jobs-and-careers"
+  },
+  {
+   "name": "Mphasis",
+   "ats": "workday",
+   "host": "mphasis.wd3.myworkdayjobs.com",
+   "site": "Mphasis"
+  },
+  {
+   "name": "Sanofi",
+   "ats": "workday",
+   "host": "sanofi.wd3.myworkdayjobs.com",
+   "site": "SanofiCareers"
+  },
+  {
+   "name": "AstraZeneca",
+   "ats": "workday",
+   "host": "astrazeneca.wd3.myworkdayjobs.com",
+   "site": "Careers"
+  },
+  {
+   "name": "Novartis",
+   "ats": "workday",
+   "host": "novartis.wd3.myworkdayjobs.com",
+   "site": "Novartis_Careers"
+  },
+  {
+   "name": "Texas Instruments",
+   "ats": "workday",
+   "host": "ti.wd1.myworkdayjobs.com",
+   "site": "TI_Careers"
+  },
+  {
+   "name": "TCS",
+   "ats": "site",
+   "site": "tcs",
+   "country": "India"
+  },
+  {
+   "name": "Infosys",
+   "ats": "site",
+   "site": "infosys",
+   "country": "India"
+  },
+  {
+   "name": "Cognizant",
+   "ats": "site",
+   "site": "cognizant",
+   "country": "India"
+  },
+  {
+   "name": "LTIMindtree",
+   "ats": "site",
+   "site": "ltimindtree",
+   "country": "India"
+  },
+  {
+   "name": "Capgemini",
+   "ats": "site",
+   "site": "capgemini",
+   "country": "India"
+  },
+  {
+   "name": "Deloitte (USI)",
+   "ats": "site",
+   "site": "deloitte-usi",
+   "country": "India"
+  },
+  {
+   "name": "Deloitte (India)",
+   "ats": "site",
+   "site": "deloitte-southasia",
+   "country": "India"
+  },
+  {
+   "name": "IBM",
+   "ats": "site",
+   "site": "ibm",
+   "country": "India"
+  },
+  {
+   "name": "Genpact",
+   "ats": "workday",
+   "host": "genpact.wd108.myworkdayjobs.com",
+   "site": "External_Careers"
+  },
+  {
+   "name": "Persistent Systems",
+   "ats": "zwayam",
+   "domain": "careers.persistent.com",
+   "company_id": "MTYzNDQ=",
+   "facet": {
+    "Location": [
+     "India"
+    ]
+   },
+   "job_url_prefix": "https://careers.persistent.com/jobview/",
+   "country": "India"
+  },
+  {
+   "name": "Coforge",
+   "ats": "zwayam",
+   "domain": "careers.coforge.com",
+   "company_id": "MTUxNzM=",
+   "facet": {
+    "Country": [
+     "India"
+    ]
+   },
+   "job_url_prefix": "https://careers.coforge.com/coforge/jobview/",
+   "country": "India"
+  },
+  {
+   "name": "Hexaware",
+   "ats": "oracle",
+   "host": "fa-etqo-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "location_id": "300000000446279",
+   "country": "India"
+  },
+  {
+   "name": "Zensar",
+   "ats": "oracle",
+   "host": "fa-etvl-saasfaprod1.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "location_id": "300000000435151",
+   "country": "India"
+  },
+  {
+   "name": "JPMorgan Chase",
+   "ats": "oracle",
+   "host": "jpmc.fa.oraclecloud.com",
+   "site": "CX_1001",
+   "location_id": "300000000289360",
+   "country": "India"
+  },
+  {
+   "name": "Oracle",
+   "ats": "oracle",
+   "host": "eeho.fa.us2.oraclecloud.com",
+   "site": "CX_45001",
+   "location_id": "300000000106947",
+   "country": "India"
+  },
+  {
+   "name": "American Express",
+   "ats": "oracle",
+   "host": "egug.fa.us2.oraclecloud.com",
+   "site": "CX_1",
+   "location_id": "300000000228786",
+   "country": "India"
+  },
+  {
+   "name": "Honeywell",
+   "ats": "oracle",
+   "host": "ibqbjb.fa.ocs.oraclecloud.com",
+   "site": "CX_1",
+   "location_id": "300000000469485",
+   "country": "India"
+  },
+  {
+   "name": "Dell Technologies",
+   "ats": "oracle",
+   "host": "enterpriseplatform.dell.com",
+   "site": "CX_1001",
+   "location_id": "300000000471053",
+   "public_url": "https://jobs.dell.com/en/sites/careers/job/{id}",
+   "country": "India"
+  },
+  {
+   "name": "Amazon",
+   "ats": "site",
+   "site": "amazon",
+   "country_code": "IND",
+   "country": "India"
+  },
+  {
+   "name": "Deutsche Bank",
+   "ats": "site",
+   "site": "deutsche-bank",
+   "country_id": "81",
+   "country": "India"
+  },
+  {
+   "name": "Microsoft",
+   "ats": "eightfold",
+   "base": "https://apply.careers.microsoft.com",
+   "domain": "microsoft.com",
+   "location": "India",
+   "country": "India"
+  },
+  {
+   "name": "Qualcomm",
+   "ats": "eightfold",
+   "base": "https://careers.qualcomm.com",
+   "domain": "qualcomm.com",
+   "location": "India",
+   "country": "India"
+  },
+  {
+   "name": "HSBC",
+   "ats": "eightfold",
+   "base": "https://portal.careers.hsbc.com",
+   "domain": "hsbc.com",
+   "location": "India",
+   "classic": true,
+   "country": "India"
+  },
+  {
+   "name": "Morgan Stanley",
+   "ats": "workday",
+   "host": "ms.wd5.myworkdayjobs.com",
+   "site": "External"
+  },
+  {
+   "name": "Barclays",
+   "ats": "workday",
+   "host": "barclays.wd3.myworkdayjobs.com",
+   "site": "External_Career_Site_Barclays"
+  },
+  {
+   "name": "Target",
+   "ats": "workday",
+   "host": "target.wd5.myworkdayjobs.com",
+   "site": "targetcareers"
+  },
+  {
+   "name": "PayPal",
+   "ats": "workday",
+   "host": "paypal.wd1.myworkdayjobs.com",
+   "site": "jobs"
+  },
+  {
+   "name": "Visa",
+   "ats": "workday",
+   "host": "visa.wd5.myworkdayjobs.com",
+   "site": "Visa"
+  },
+  {
+   "name": "Shell",
+   "ats": "workday",
+   "host": "shell.wd3.myworkdayjobs.com",
+   "site": "ShellCareers"
+  },
+  {
+   "name": "Unilever",
+   "ats": "workday",
+   "host": "unilever.wd3.myworkdayjobs.com",
+   "site": "Unilever_Experienced_Professionals"
+  },
+  {
+   "name": "State Street",
+   "ats": "workday",
+   "host": "statestreet.wd1.myworkdayjobs.com",
+   "site": "Global"
+  },
+  {
+   "name": "Caterpillar",
+   "ats": "workday",
+   "host": "cat.wd5.myworkdayjobs.com",
+   "site": "CaterpillarCareers"
+  },
+  {
+   "name": "Bank of America (India)",
+   "ats": "workday",
+   "host": "ghr.wd1.myworkdayjobs.com",
+   "site": "lateral-ba_continuum",
+   "country": "India"
+  }
+ ]
+}
