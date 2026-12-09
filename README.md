@@ -1,35 +1,56 @@
 <p align="center"><img src="assets/wordmark.png" alt="FDE Role Finder" width="720"></p>
 
-<p align="center"><b>Give it your resume. It finds the open AI roles worth your application, under any title: the ones you fit now, and the ones worth applying to anyway, with what is missing named plainly and a free course to close it. Every link checked live.</b></p>
+<h3 align="center">Free. Give it your resume, and in about ten minutes it shows you the AI jobs worth applying for today, what is missing for each, and a free course to close the gap.</h3>
 
-<p align="center"><img src="assets/demo.gif" alt="A real run: the skill reads a resume, names its angles, searches employers' own job sites and writes a short list" width="800"></p>
-<p align="center"><sub>A real run on a made-up resume, sped up. The video that explains it: <a href="VIDEO_LINK">How to become a forward deployed engineer from your IT job</a> (link coming).</sub></p>
+<p align="center"><img src="assets/demo.gif" alt="The short list from a real run, then the run that made it" width="800"></p>
+<p align="center"><sub>A real run on a made-up resume: the short list first, then the search that found it, sped up. More on <a href="https://www.youtube.com/@chiragkhanijau">my YouTube channel</a>.</sub></p>
 
-## What it does
+## Start here: paste one prompt, nothing to install
 
-Forward deployed engineers (FDEs) build and deploy AI **with** a customer or a business team and stay until it works. For every role called FDE there are about three more doing the same work under other names: Deployment Strategist, Applied AI Architect, AI Solutions Engineer, AI Success Manager, SAP Business AI Lead, GenAI consultant. Most people search the one title they already hold and miss them.
+**1. Copy the prompt.** Open [PROMPT.md](PROMPT.md) and copy everything in the grey box.
 
-This skill reads your resume the way a good recruiter would, from several directions at once:
+**2. Paste it into a new chat** in Claude (claude.ai or the Claude app) or ChatGPT, with web search turned on. Fill in the first two lines (your city, and one preference such as "remote only"), then attach your resume.
 
-1. **Your angles.** Your specialty, your platform, your industry, how close you work with customers, and what you did most recently. Each one backed by a line from your resume.
-2. **Searches that combine each angle with AI.** "SAP finance + AI", "banking QA + AI evaluation", "presales + applied AI".
-3. **Employers' own job sites.** About 230 of them, including the big IT services firms and global capability centres in India, plus web search. Never LinkedIn, Indeed, Glassdoor or Naukri.
-4. **Two gates on every posting, then three honest tiers.** The place and travel fit you, and the duties really are building or deploying AI with customers. Then it marks every must-have against your resume (years as numbers, and a "PoC" never counts as "production") and sorts the role into a tier (below).
-5. **A live check on every link**, in the same run.
-6. **A short list** (up to 10) with one reason each, what is missing for each role, and a free course to close it. "Within reach next" is always there too.
-7. **Every Monday, if you want.** It remembers what it showed you, so the next run shows only new roles.
+**3. Send.** In a few minutes you get your short list, with a link to each job that was checked live in that chat.
 
-## Three honest tiers
+Your resume goes to that chat service, as anything you share there does. The prompt tells it never to put your name or contact details into a web search.
 
-Most people apply when they meet 60 to 70 percent of a job's list, and employers ask them to. Anthropic writes on its job posts: "We encourage you to apply even if you do not believe you meet every single qualification." So the report does not hide those roles. It labels them.
+## What you get
 
-| Tier | What it means | What you get |
-|---|---|---|
-| **Strong fit** | You pass a strict recruiter's ten-second screen: the years, the level and the core must-haves are on your resume | The role, why you, the one gap if any, the link |
-| **Stretch: apply anyway** | Not every box, but a fair application a hiring manager would read: the same kind of work, close on years and level, most of the must-haves met | "You meet about 4 of 6 must-haves", each missing one named, the course that closes it, and how to say it honestly when you apply |
-| **Within reach next** | Not yet a fair application | The kinds of roles, the nearest misses and what stops them, the course that opens them (no links) |
+Every role is one you could apply for today, in your city, where the work is building or deploying AI with customers. Each one says why you fit, what is missing, and the free course that closes it.
 
-Only the fit bar changes for Stretch. Every listed role, in either tier, is open today, real, in your place, and FDE work. A different profession (quota sales, production software, model training, people management), a title two levels up, or a visa you do not hold is never a stretch.
+<table><tr>
+<td width="50%"><img src="assets/result-strong-fit.png" alt="A Strong fit role from a real report: the fit, the must-haves marked yes, partial or no, the place, the gap and the course"></td>
+<td width="50%"><img src="assets/result-stretch.png" alt="A Stretch role from a real report: the score, what is missing, the course, and how to say it in your application"></td>
+</tr><tr>
+<td><sub><b>Strong fit.</b> You pass a strict recruiter's screen. Your one gap, and the course for it.</sub></td>
+<td><sub><b>Stretch: apply anyway.</b> You meet most of it. What is missing is named, with how to say it honestly.</sub></td>
+</tr></table>
+
+And **Within reach next**: the roles you are close to, what stops you, and which course opens them. Most people apply when they meet 60 to 70 percent of a job's list, and employers ask them to. Anthropic writes on its job posts: "We encourage you to apply even if you do not believe you meet every single qualification." So the report does not hide those roles. It labels them.
+
+<sub>Pictures from real reports on made-up resumes, Dec 8, 2026.</sub>
+
+## Every Monday, only new roles
+
+Jobs open every week. Run it again each Monday and it shows only roles it has not shown you before.
+
+- **The prompt:** send "Run it again" in the same chat each Monday.
+- **The full skill (below):** at the end of a run it asks once, and sets nothing up without your yes.
+
+<p><img src="assets/weekly-offer.png" alt="The skill's question at the end of a real run: Want this to run automatically every Monday? Say yes and I'll set it up." width="620"></p>
+
+## Who it is for
+
+People in IT who want to move into AI work without starting over: testers, SAP and ERP consultants, developers, data engineers, presales and solutions consultants, security engineers, project and delivery leads. Especially if you work at an IT services firm or a global capability centre and think "FDE" is only for Silicon Valley engineers.
+
+## What it will not do
+
+- Put your name or contact details into a web search. Searches use only job titles, skills and your city. The full skill reads your resume on your own computer; the prompt shares it only with the chat you paste it into.
+- Log in anywhere, read LinkedIn, Indeed, Glassdoor or Naukri, or apply to anything.
+- Pad the list, or blur the line. A stretch role is labelled stretch, with what is missing; a short true list beats a long hopeful one.
+- Invent or upgrade your experience. "Pilot" stays "pilot".
+- Set up a weekly run unless you say yes.
 
 ## Proof, from real runs on made-up resumes
 
@@ -43,25 +64,46 @@ Only the fit bar changes for Stretch. Every listed role, in either tier, is open
 
 The full reports are in [samples/](samples/). A fresh checker that saw only the resumes and the reports opened every link and judged every role for seven made-up people (QA, SAP, security, presales, data, a Java developer and a test lead): 16 of 18 listed roles were open, real FDE work, in the right place, and fit the tier they were listed in. The two misses were labelled Strong when they were Stretch. Two people (an identity engineer in Dallas who wants on-site work, a test lead in Chennai) got no role in three runs each: every FDE role near them needed production software engineering or hands-on AI they do not have yet, and the report says so and what opens them.
 
-## Who it is for
+## Free courses it points you to
 
-People in IT who want to move into AI work without starting over: testers, SAP and ERP consultants, developers, data engineers, presales and solutions consultants, security engineers, project and delivery leads. Especially if you work at an IT services firm or a global capability centre and think "FDE" is only for Silicon Valley engineers.
+| Gap | Free first | Length |
+|---|---|---|
+| Grading AI answers that vary (evals) | [Anthropic: Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | 1 hr |
+| Building with a model: tools, RAG, MCP, agents | [Anthropic: Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | 9 hr |
+| A first build, from zero | [Kaggle 5-Day AI Agents](https://www.kaggle.com/learn-guide/5-day-agents-vibecoding) | 5 days, self-paced |
+| Scoping an AI use case with the customer | [OpenAI Academy: Scope AI Solutions](https://academy.openai.com/public/courses/scope-ai-solutions-kjplw) (free sign-up) | about 45 min |
+| SAP: building agents with Joule | [SAP Learning: Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) (free SAP account) | 1.5 hr |
+| Evaluating agents | [DeepLearning.AI: Evaluating AI Agents](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) | 2 hr 41 min |
 
-## What it will not do
+Checked Dec 2026. The full list, by gap and by platform, is in [references/courses.md](references/courses.md).
 
-- Upload your resume anywhere. It runs on your computer; searches use only job titles, skills and your city.
-- Log in anywhere, read LinkedIn, Indeed, Glassdoor or Naukri, or apply to anything.
-- Pad the list, or blur the line. A stretch role is labelled stretch, with what is missing; a short true list beats a long hopeful one.
-- Invent or upgrade your experience. "Pilot" stays "pilot".
-- Set up a weekly run unless you say yes.
+---
 
-## Your resume stays on your computer
+## The full skill, for Claude Code and Codex
+
+The prompt searches the web. The full skill also reads about 230 employers' own job sites directly (including the big IT services firms and global capability centres in India), remembers what it showed you, and can run every Monday on its own. It needs [Claude Code](https://claude.com/claude-code) on a paid Claude plan, or OpenAI's [Codex](https://developers.openai.com/codex).
+
+### What it does
+
+Forward deployed engineers (FDEs) build and deploy AI **with** a customer or a business team and stay until it works. For every role called FDE there are about three more doing the same work under other names: Deployment Strategist, Applied AI Architect, AI Solutions Engineer, AI Success Manager, SAP Business AI Lead, GenAI consultant. Most people search the one title they already hold and miss them.
+
+This skill reads your resume the way a good recruiter would, from several directions at once:
+
+1. **Your angles.** Your specialty, your platform, your industry, how close you work with customers, and what you did most recently. Each one backed by a line from your resume.
+2. **Searches that combine each angle with AI.** "SAP finance + AI", "banking QA + AI evaluation", "presales + applied AI".
+3. **Employers' own job sites.** About 230 of them, including the big IT services firms and global capability centres in India, plus web search. Never LinkedIn, Indeed, Glassdoor or Naukri.
+4. **Two gates on every posting, then three honest tiers.** The place and travel fit you, and the duties really are building or deploying AI with customers. Then it marks every must-have against your resume (years as numbers, and a "PoC" never counts as "production") and sorts the role into a tier (below).
+5. **A live check on every link**, in the same run.
+6. **A short list** (up to 10) with one reason each, what is missing for each role, and a free course to close it. "Within reach next" is always there too.
+7. **Every Monday, if you want.** It remembers what it showed you, so the next run shows only new roles.
+
+### Your resume stays on your computer
 
 The skill runs inside Claude Code (or Codex) on your own machine. Your resume is read there and this skill sends it nowhere. Web searches contain only job titles, skills and your city, never your name, contact details or employers. (The AI tool itself sends what it reads to its model to do the work, as it does for any file you open with it.)
 
-## Install in three steps (about five minutes)
+### Install in three steps (about five minutes)
 
-You need [Claude Code](https://claude.com/claude-code) on a paid Claude plan, or OpenAI's [Codex](https://developers.openai.com/codex). Python 3 makes it faster (Macs have it; on Windows, get it from python.org). Without it, the skill uses web search only.
+Python 3 makes it faster (Macs have it; on Windows, get it from python.org). Without it, the skill uses web search only.
 
 **1. Download.** On this page click the green **Code** button, then **Download ZIP**, and unzip it. If the folder is called `fde-role-finder-main`, rename it to `fde-role-finder`.
 
@@ -80,7 +122,7 @@ Find forward deployed engineer roles that fit my resume: resume.pdf. I'm in Pune
 
 It takes 5 to 10 minutes and saves a report called `fde-roles-<name>-<date>.md` in the same folder. Your AI tool will ask permission to run the search script and to search the web: say yes. In Codex, also allow network access for the script when it asks.
 
-## Every Monday, automatically
+### Every Monday, automatically
 
 At the end of a run it asks once: "Want this to run automatically every Monday? Say yes and I'll set it up." It sets nothing up without your yes. Each weekly run shows only roles you have not seen.
 
@@ -90,11 +132,7 @@ At the end of a run it asks once: "Want this to run automatically every Monday? 
 | **Claude Code in the cloud** (`/schedule`) | The skill and your resume in a private GitHub repository, and network access opened for job sites. Runs with your computer off. | A session in Claude Code on claude.ai. No email. |
 | **ChatGPT scheduled task** | [PROMPT.md](PROMPT.md) with your resume pasted as text (a task cannot read files stored in a project). Automatic runs have been skipping the web search lately, so check that the links are live. | The task's chat, plus push or email |
 
-## No Claude Code or Codex? Use the prompt
-
-[PROMPT.md](PROMPT.md) is the same method as one prompt for Claude.ai or ChatGPT with web search turned on. Paste it, attach your resume, and send. (There, your resume goes to that chat service, as anything you share there does.)
-
-## How it works
+### How it works
 
 ```
 resume ─> 5 angles ─> searches (angle + AI) ─> ~230 employers' own job sites + web search
@@ -117,20 +155,7 @@ report <─ Strong · Stretch · Within reach <─ 2 gates + fit <─ read every
 | `references/weekly.md` | How the Monday run is set up |
 | `scripts/fde_roles.py` | Searches the job sites, reads postings, checks links, remembers what it showed (standard Python, nothing to install) |
 
-## Free courses it points you to
-
-| Gap | Free first | Length |
-|---|---|---|
-| Grading AI answers that vary (evals) | [Anthropic: Introduction to evals](https://academy.claude.com/courses/introduction-to-evals) | 1 hr |
-| Building with a model: tools, RAG, MCP, agents | [Anthropic: Building with the Claude API](https://academy.claude.com/courses/building-with-the-claude-api) | 9 hr |
-| A first build, from zero | [Kaggle 5-Day AI Agents](https://www.kaggle.com/learn-guide/5-day-agents-vibecoding) | 5 days, self-paced |
-| Scoping an AI use case with the customer | [OpenAI Academy: Scope AI Solutions](https://academy.openai.com/public/courses/scope-ai-solutions-kjplw) (free sign-up) | about 45 min |
-| SAP: building agents with Joule | [SAP Learning: Developing with Joule Studio](https://learning.sap.com/learning-journeys/developing-with-joule-studio) (free SAP account) | 1.5 hr |
-| Evaluating agents | [DeepLearning.AI: Evaluating AI Agents](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) | 2 hr 41 min |
-
-Checked Dec 2026. The full list, by gap and by platform, is in [references/courses.md](references/courses.md).
-
-## Add employers
+### Add employers
 
 Open `references/companies.json` and add a line. If the company's jobs page is on `job-boards.greenhouse.io/<slug>`, `jobs.lever.co/<slug>` or `jobs.ashbyhq.com/<slug>`, add `{"name": "Company", "ats": "greenhouse", "slug": "<slug>"}` (or `lever`, `ashby`). For a Workday site (`<company>.wd3.myworkdayjobs.com/<site>`), add `{"name": "Company", "ats": "workday", "host": "<company>.wd3.myworkdayjobs.com", "site": "<site>"}`.
 
