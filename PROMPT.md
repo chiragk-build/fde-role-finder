@@ -1,6 +1,6 @@
 # FDE Role Finder: the one-prompt version
 
-For Claude.ai or ChatGPT with **web search turned on**. Copy everything in the box below, paste it into a new chat, attach your resume (or paste it under the prompt), fill in the two lines at the top, and send. It takes a few minutes.
+For Claude.ai or ChatGPT with **web search turned on**. Copy everything in the box below, paste it into a new chat, attach your resume (or paste it under the prompt), fill in the two lines at the top, and send. It takes about ten minutes.
 
 Your resume goes to the chat service you paste it into, as with anything you share there. The prompt tells it never to put your personal details into a web search. The Claude Code skill keeps the resume on your own computer.
 

@@ -18,7 +18,7 @@
 
 **2. Paste it into a new chat** in Claude (claude.ai or the Claude app) or ChatGPT, with web search turned on. Fill in the first two lines (your city, and one preference such as "remote only"), then attach your resume.
 
-**3. Send.** In a few minutes you get your short list, with a link to each job that was checked live in that chat.
+**3. Send.** In about ten minutes you get your short list, with a link to each job that was checked live in that chat.
 
 Your resume goes to that chat service, as anything you share there does. The prompt tells it never to put your name or contact details into a web search.
 
@@ -34,7 +34,7 @@ Every role is one you could apply for today, in your city, where the work is bui
 
 <p><img src="assets/result-stretch.png" alt="A Stretch role from a real report: the score, what is missing, the course, and how to say it in your application" width="640"></p>
 
-And **Within reach next**: the roles you are close to, what stops you, and which course opens them. Most people apply when they meet 60 to 70 percent of a job's list, and employers ask them to. Anthropic writes on its job posts: "We encourage you to apply even if you do not believe you meet every single qualification." So the report does not hide those roles. It labels them.
+And **Within reach next**: the roles you are close to, what stops you, and which course opens them. Anthropic writes on its job posts: "We encourage you to apply even if you do not believe you meet every single qualification." So the report does not hide those roles. It labels them.
 
 <sub>Pictures from real reports on made-up resumes, Dec 8, 2026.</sub>
 
@@ -69,7 +69,7 @@ People in IT who want to move into AI work without starting over: testers, SAP a
 | SDET, 8 years, Hyderabad, before and after adding one line (an evaluation suite he built) | Before: nothing listed; Wipro's Gen AI Consultant was the nearest miss at 42%. After: the same role opens as a Stretch at 67%. An independent checker agrees. |
 | QA engineer, 6 years, Pune | 1 Stretch: Forward Deployed Engineer at Level AI, remote from India on US hours. Score 2.5 of 4; what is missing is named, with a course for each. |
 
-The full reports are in [samples/](samples/). A fresh checker that saw only the resumes and the reports opened every link and judged every role for seven made-up people (QA, SAP, security, presales, data, a Java developer and a test lead): 16 of 18 listed roles were open, real FDE work, in the right place, and fit the tier they were listed in. The two misses were labelled Strong when they were Stretch. Two people (an identity engineer in Dallas who wants on-site work, a test lead in Chennai) got no role in three runs each: every FDE role near them needed production software engineering or hands-on AI they do not have yet, and the report says so and what opens them.
+The full reports are in [samples/](samples/). A fresh checker ([its results, role by role](samples/checker-dec-8.md)) that saw only the resumes and the reports opened every link and judged every role for seven made-up people (QA, SAP, security, presales, data, a Java developer and a test lead): 16 of 18 listed roles were open, real FDE work, in the right place, and fit the tier they were listed in. The two misses were labelled Strong when they were Stretch. Two people (an identity engineer in Dallas who wants on-site work, a test lead in Chennai) got no role in three runs each: every FDE role near them needed production software engineering or hands-on AI they do not have yet, and the report says so and what opens them.
 
 ## Free courses it points you to
 
@@ -135,7 +135,7 @@ Python 3 makes it faster (Macs have it; on Windows, get it from python.org). Wit
 Find forward deployed engineer roles that fit my resume: resume.pdf. I'm in Pune, open to remote in India.
 ```
 
-It takes 5 to 10 minutes and saves a report called `fde-roles-<name>-<date>.md` in the same folder. Your AI tool will ask permission to run the search script and to search the web: say yes. In Codex, also allow network access for the script when it asks.
+It takes about 10 to 15 minutes and saves a report called `fde-roles-<name>-<date>.md` in the same folder. Your AI tool will ask permission to run the search script and to search the web: say yes. In Codex, also allow network access for the script when it asks.
 
 ### Every Monday, automatically
 

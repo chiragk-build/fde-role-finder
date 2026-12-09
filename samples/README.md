@@ -17,3 +17,5 @@ Each report has three tiers: **Strong fit** (passes a strict recruiter's screen)
 A tier is a label, not a promise. Stretch roles say plainly what is missing, so you can decide.
 
 The demo at the top of the main page is the SAP run, sped up.
+
+The independent check of these reports, role by role: [checker-dec-8.md](checker-dec-8.md).
