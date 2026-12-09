@@ -2,6 +2,13 @@
 
 <h3 align="center">Free. Give it your resume, and in about ten minutes it shows you the AI jobs worth applying for today, what is missing for each, and a free course to close the gap.</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/price-free-E8743B?style=flat-square" alt="Free">
+  <a href="#start-here-paste-one-prompt-nothing-to-install"><img src="https://img.shields.io/badge/works_in-Claude_%7C_ChatGPT_%7C_Claude_Code_%7C_Codex-1C1814?style=flat-square" alt="Works in Claude, ChatGPT, Claude Code and Codex"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-1.0.0-1C1814?style=flat-square" alt="Version 1.0.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-1C1814?style=flat-square" alt="MIT licence"></a>
+</p>
+
 <p align="center"><img src="assets/demo.gif" alt="The short list from a real run, then the run that made it" width="800"></p>
 <p align="center"><sub>A real run on a made-up resume: the short list first, then the search that found it, sped up. More on <a href="https://www.youtube.com/@chiragkhanijau">my YouTube channel</a>.</sub></p>
 
@@ -76,6 +83,14 @@ The full reports are in [samples/](samples/). A fresh checker that saw only the 
 | Evaluating agents | [DeepLearning.AI: Evaluating AI Agents](https://www.deeplearning.ai/short-courses/evaluating-ai-agents/) | 2 hr 41 min |
 
 Checked Dec 2026. The full list, by gap and by platform, is in [references/courses.md](references/courses.md).
+
+## Did it help?
+
+- **It found you a role, an interview or an offer?** [Share what it found](https://github.com/chiragk-build/fde-role-finder/issues/new?template=share-a-result.yml). It shows the next person in IT what is possible.
+- **Something wrong?** A dead link, a role in the wrong tier, a course that moved: [report a problem](https://github.com/chiragk-build/fde-role-finder/issues/new?template=report-a-problem.yml). Never paste your resume; the page is public.
+- **A company it should read?** [Suggest an employer](https://github.com/chiragk-build/fde-role-finder/issues/new?template=suggest-an-employer.yml).
+
+If it helped you, a star helps the next person in IT find it.
 
 ---
 

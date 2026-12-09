@@ -1,0 +1,43 @@
+name: Report a problem
+description: A dead link, a wrong role, or something that did not run.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **This page is public.** Never paste your resume or your full report. Copy only the line that is wrong, without your name or contact details.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What went wrong?
+      options:
+        - A link was dead or not a real job
+        - A role was in the wrong tier (Strong fit, Stretch, Within reach)
+        - A role was not really AI work with customers
+        - It would not run or stopped halfway
+        - A course link was wrong
+        - Something else
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How did you run it?
+      options:
+        - The prompt in Claude
+        - The prompt in ChatGPT
+        - The skill in Claude Code
+        - The skill in Codex
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what you expected
+      placeholder: "e.g. Role 2 was listed as Strong fit, but the posting asks for 5 years of Python and my resume has none."
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: The job or course link, if there is one

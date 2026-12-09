@@ -1,0 +1,24 @@
+name: Suggest an employer
+description: A company whose own job site it should read.
+title: "Employer: "
+labels: ["enhancement"]
+body:
+  - type: input
+    id: company
+    attributes:
+      label: Company
+      placeholder: "e.g. Infosys"
+    validations:
+      required: true
+  - type: input
+    id: careers
+    attributes:
+      label: Link to its jobs page
+      placeholder: "e.g. https://jobs.lever.co/company"
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it belongs
+      description: A role there that is building or deploying AI with customers, under any title.

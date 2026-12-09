@@ -1,0 +1,49 @@
+name: Share what it found
+description: It found you a role, an interview or an offer? Tell the next person.
+title: "It worked: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Your story shows the next person in IT what is possible.
+        **This page is public.** Do not paste your resume, your name in the report, or anything you would not post on LinkedIn.
+  - type: dropdown
+    id: outcome
+    attributes:
+      label: What happened?
+      options:
+        - It found roles I had not seen
+        - I applied
+        - I got an interview
+        - I got an offer
+        - I took a course it suggested
+    validations:
+      required: true
+  - type: input
+    id: background
+    attributes:
+      label: Your background
+      placeholder: "e.g. SAP finance consultant, 9 years"
+    validations:
+      required: true
+  - type: input
+    id: role
+    attributes:
+      label: The role it found (title, and company if you are happy to say)
+      placeholder: "e.g. Forward Deployed Architect, HighRadius"
+  - type: dropdown
+    id: how
+    attributes:
+      label: How did you run it?
+      options:
+        - The prompt in Claude
+        - The prompt in ChatGPT
+        - The skill in Claude Code
+        - The skill in Codex
+    validations:
+      required: true
+  - type: textarea
+    id: story
+    attributes:
+      label: In a few lines
+      description: What surprised you? What would you tell someone starting out?
